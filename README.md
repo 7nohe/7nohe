@@ -3,10 +3,10 @@
 ### :koala: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1543](https://github.com/gurenjs/guren/pull/1543) in [gurenjs/guren](https://github.com/gurenjs/guren)
-2. 💪 Opened PR [#1545](https://github.com/gurenjs/guren/pull/1545) in [gurenjs/guren](https://github.com/gurenjs/guren)
-3. 💪 Opened PR [#1544](https://github.com/gurenjs/guren/pull/1544) in [gurenjs/guren](https://github.com/gurenjs/guren)
-4. 💪 Opened PR [#1](https://github.com/gurenjs/agents-on-guren/pull/1) in [gurenjs/agents-on-guren](https://github.com/gurenjs/agents-on-guren)
+1. 💪 Opened PR [#1553](https://github.com/gurenjs/guren/pull/1553) in [gurenjs/guren](https://github.com/gurenjs/guren)
+2. 🎉 Merged PR [#1551](https://github.com/gurenjs/guren/pull/1551) in [gurenjs/guren](https://github.com/gurenjs/guren)
+3. 🎉 Merged PR [#1549](https://github.com/gurenjs/guren/pull/1549) in [gurenjs/guren](https://github.com/gurenjs/guren)
+4. 🎉 Merged PR [#1552](https://github.com/gurenjs/guren/pull/1552) in [gurenjs/guren](https://github.com/gurenjs/guren)
 <!--END_SECTION:activity-->
 
 ---
