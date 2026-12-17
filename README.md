@@ -3,10 +3,10 @@
 ### :koala: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1641](https://github.com/gurenjs/guren/pull/1641) in [gurenjs/guren](https://github.com/gurenjs/guren)
-2. 💪 Opened PR [#6](https://github.com/gurenjs/agents-on-guren/pull/6) in [gurenjs/agents-on-guren](https://github.com/gurenjs/agents-on-guren)
-3. 💪 Opened PR [#1640](https://github.com/gurenjs/guren/pull/1640) in [gurenjs/guren](https://github.com/gurenjs/guren)
-4. 🚀 Published release [v2.44.2](https://github.com/gurenjs/guren/releases/tag/v2.44.2) in [gurenjs/guren](https://github.com/gurenjs/guren)
+1. 🎉 Merged PR [#8](https://github.com/7nohe/remark-link-to-card/pull/8) in [7nohe/remark-link-to-card](https://github.com/7nohe/remark-link-to-card)
+2. 💪 Opened PR [#8](https://github.com/7nohe/remark-link-to-card/pull/8) in [7nohe/remark-link-to-card](https://github.com/7nohe/remark-link-to-card)
+3. 🎉 Merged PR [#7](https://github.com/7nohe/remark-link-to-card/pull/7) in [7nohe/remark-link-to-card](https://github.com/7nohe/remark-link-to-card)
+4. 💪 Opened PR [#7](https://github.com/7nohe/remark-link-to-card/pull/7) in [7nohe/remark-link-to-card](https://github.com/7nohe/remark-link-to-card)
 <!--END_SECTION:activity-->
 
 ---
