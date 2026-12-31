@@ -3,10 +3,10 @@
 ### :koala: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1663](https://github.com/gurenjs/guren/pull/1663) in [gurenjs/guren](https://github.com/gurenjs/guren)
-2. 💪 Opened PR [#1](https://github.com/7nohe/kotonoha/pull/1) in [7nohe/kotonoha](https://github.com/7nohe/kotonoha)
-3. 🎉 Merged PR [#1661](https://github.com/gurenjs/guren/pull/1661) in [gurenjs/guren](https://github.com/gurenjs/guren)
-4. 🎉 Merged PR [#1](https://github.com/gurenjs/guren-ui/pull/1) in [gurenjs/guren-ui](https://github.com/gurenjs/guren-ui)
+1. 💪 Opened PR [#1670](https://github.com/gurenjs/guren/pull/1670) in [gurenjs/guren](https://github.com/gurenjs/guren)
+2. 🎉 Merged PR [#301](https://github.com/7nohe/openapi-react-query-codegen/pull/301) in [7nohe/openapi-react-query-codegen](https://github.com/7nohe/openapi-react-query-codegen)
+3. 💪 Opened PR [#301](https://github.com/7nohe/openapi-react-query-codegen/pull/301) in [7nohe/openapi-react-query-codegen](https://github.com/7nohe/openapi-react-query-codegen)
+4. 🎉 Merged PR [#300](https://github.com/7nohe/openapi-react-query-codegen/pull/300) in [7nohe/openapi-react-query-codegen](https://github.com/7nohe/openapi-react-query-codegen)
 <!--END_SECTION:activity-->
 
 ---
